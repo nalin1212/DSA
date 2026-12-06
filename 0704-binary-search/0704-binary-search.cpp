@@ -1,13 +1,19 @@
 class Solution {
 public:
     int search(vector<int>& nums, int target) {
-        // Find the insertion position `idx`.
-        int idx = upper_bound(nums.begin(), nums.end(), target) - nums.begin();
+        int n =nums.size();
+        int low =0 ,high= n-1;
+        while(low<=high){
+            int mid= (low +high) /2;
+            if (nums[mid]==target) return mid ;
+            else if (target>nums[mid]) low =mid+1;
+            else high =mid -1;
+            }
 
-        if (idx > 0 && nums[idx - 1] == target) {
-            return idx - 1;
-        } else {
             return -1;
-        }    
-    }
+
+
+
+        }
+        
 };
