@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/nalin1212/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/nalin1212/DSA/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/nalin1212/DSA/tree/master/0485-max-consecutive-ones) |
+| [0540-single-element-in-a-sorted-array](https://github.com/nalin1212/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/nalin1212/DSA/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/nalin1212/DSA/tree/master/0729-my-calendar-i) |
 | [0835-image-overlap](https://github.com/nalin1212/DSA/tree/master/0835-image-overlap) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/nalin1212/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/nalin1212/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/nalin1212/DSA/tree/master/0268-missing-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/nalin1212/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/nalin1212/DSA/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/nalin1212/DSA/tree/master/0729-my-calendar-i) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/nalin1212/DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
