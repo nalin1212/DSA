@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/nalin1212/DSA/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/nalin1212/DSA/tree/master/0729-my-calendar-i) |
 | [0835-image-overlap](https://github.com/nalin1212/DSA/tree/master/0835-image-overlap) |
+| [0875-koko-eating-bananas](https://github.com/nalin1212/DSA/tree/master/0875-koko-eating-bananas) |
 | [1140-stone-game-ii](https://github.com/nalin1212/DSA/tree/master/1140-stone-game-ii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/nalin1212/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1386-cinema-seat-allocation](https://github.com/nalin1212/DSA/tree/master/1386-cinema-seat-allocation) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/nalin1212/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/nalin1212/DSA/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/nalin1212/DSA/tree/master/0729-my-calendar-i) |
+| [0875-koko-eating-bananas](https://github.com/nalin1212/DSA/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/nalin1212/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/nalin1212/DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nalin1212/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
