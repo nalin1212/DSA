@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/nalin1212/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/nalin1212/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/nalin1212/DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/nalin1212/DSA/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/nalin1212/DSA/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/nalin1212/DSA/tree/master/0836-rectangle-overlap) |
 | [1140-stone-game-ii](https://github.com/nalin1212/DSA/tree/master/1140-stone-game-ii) |
@@ -411,4 +412,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/nalin1212/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/nalin1212/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
